@@ -1,0 +1,12 @@
+{
+  "byte_order_u32": {
+    "prefix": "byte_order_u32",
+    "body": "byte_order_u32(${1:bytes}, ${2:offset})",
+    "description": "Byte Order U32 \u00b7 Decode four validated bytes beginning at an offset into an unsigned big-endian 32-bit value represented exactly in FP64."
+  },
+  "Import byte_order_u32": {
+    "prefix": "use_byte_order_u32",
+    "body": "use vendor::byte_order_u32::byte_order_u32;",
+    "description": "Import the installed Byte Order U32 module"
+  }
+}
