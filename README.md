@@ -6,6 +6,9 @@ Decode four validated bytes beginning at an offset into an unsigned big-endian 3
 
 Data integrity, identifiers and formats · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-byte-order-u32](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-byte-order-u32.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-byte-order-u32)
+
 ## Function
 
 ```blyx
